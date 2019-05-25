@@ -14,7 +14,7 @@ Once you are able to clone, build and run your application on your local machine
 
    
 
-- Add VIRTUAL_HOST to the environment of the service which you want to be reachable by the subdomain (like the node server in case of SenData). There can be only one such service in your docker-compose.
+- Add `VIRTUAL_HOST` to the environment of the service which you want to be reachable by the subdomain (like the node server in case of SenData). There can be only one such service in your docker-compose.
 
 Helpful links-
 - <https://docs.docker.com/compose/gettingstarted/>
