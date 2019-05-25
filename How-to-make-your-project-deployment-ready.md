@@ -3,7 +3,7 @@ First step is to break your overall project into services that can be run indepe
 
 
 Once you are able to clone, build and run your application on your local machine, you need to make a few changes to your docker-compose.yml to make sure it works with deploybot. They are-
-- Prefix each image name with “${REGISTRY_NAME}”
+- Prefix each image name with `${REGISTRY_NAME}`
 - For the service you need to expose to the external network, make sure it is connected to the `reverseproxy` network. For this, you can add `reverseproxy` to that service’s list of networks, and add the following at the end of the docker-compose -  
 
 ```networks:
