@@ -12,7 +12,7 @@ Note that since all images are pulled from the local registry, child servers do 
 
 We will now go into slight detail for each step in deployment. -
 - **Cloning & decrypting env-**   
-All docker-compose commands are run inside a separate container, to ensure a project does not have access to any of the host volumes (refer to scripts/custom-docker-compose). It is in this container that the project is cloned, after which the .env file is decrypted. 
+All docker-compose commands are run inside a separate container, to ensure a project does not have access to any of the host volumes (refer to `scripts/custom-docker-compose`). It is in this container that the project is cloned, after which the .env file is decrypted. 
 To ensure that we are added to the permitted users for git-secret, the deploybot also runs a listener for repo initialization on devclub-iitd, which initializes git-secret and adds ‘devclubiitd’ to the list of permitted users, every time a repo is created (refer to scripts/hooks.sh)
 - **Building images and pushing images to registries-**  
 To understand this process better, let us first understand what different arguments in a docker-compose.yml mean. We will take the docker-compose of SenData (https://github.com/devclub-iitd/SenData) for reference. For each service, we have an optional `build` argument, and an `image` argument. The `build` argument takes the path of dockerfile, and builds the image, tagging it with the value of `image` argument (read up on docker tag formats [here](https://docs.docker.com/engine/reference/commandline/tag/)).  
