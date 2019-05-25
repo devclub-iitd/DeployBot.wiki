@@ -1,6 +1,6 @@
 * [Home](https://github.com/devclub-iitd/DeployBot/wiki/Home)
-* [How it works- Part 1](https://github.com/devclub-iitd/DeployBot/wiki/How-it-works---Part-1)
-* [How it works- Part 2](https://github.com/devclub-iitd/DeployBot/wiki/How-it-work--Part-2)
+* [How it works- Part 1](https://github.com/devclub-iitd/DeployBot/wiki/How-it-works--Part-1)
+* [How it works- Part 2](https://github.com/devclub-iitd/DeployBot/wiki/How-it-work-Part-2)
 * [How to make my project deployment ready](https://github.com/devclub-iitd/DeployBot/wiki/How-to-make-my-project-deployment-ready)
 
 
