@@ -2,6 +2,7 @@
 
 1. Renew certs for local docker registry:  
 `openssl req   -newkey rsa:4096 -nodes -sha256 -keyout certs/domain.key   -x509 -days 365 -out certs/domain.crt`
+    - In the "Common Name" field enter `registry.mainvm`
 
 2. Copy `certs/*` to `/media/disk/certs/` on `mainvm`
 3. Copy `domain.crt` to `/etc/docker/certs.d/registry.mainvm:5000/ca.crt` on all VMs
