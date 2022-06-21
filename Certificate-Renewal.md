@@ -1,5 +1,5 @@
 ### Steps to renew normal certificate
-1. Run `sudo certbot renew`  
+Run 
 ```
 sudo certbot certonly --manual --manual-public-ip-logging-ok -d 'devclub.in'
 ```
