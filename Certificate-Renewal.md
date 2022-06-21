@@ -1,11 +1,20 @@
 ### Steps to renew normal certificate
 1. Run `sudo certbot renew`  
+```
+sudo certbot certonly --manual --manual-public-ip-logging-ok -d 'devclub.in'
+```
+Create the challenge file in `/var/www/html/letsencrypt/.well-known/acme-challenge/`
 
+Press ENTER in certbot terminal
+
+Reload nginx
+
+`nginx -s reload`
 
 ### Steps to renew wildcard certificate
 1. Run the command
 ```
-sudo certbot certonly --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory --manual-public-ip-logging-ok -d '*.devclub.in'
+sudo certbot certonly --manual --server https://acme-v02.api.letsencrypt.org/directory --manual-public-ip-logging-ok -d '*.devclub.in'
 ```
 in a tmux window. It will give you a TXT record to be added. **DO NOT PRESS ENTER** until step two is complete, and detach that tmux window.  
 
